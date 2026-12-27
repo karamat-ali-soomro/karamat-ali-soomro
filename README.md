@@ -8,7 +8,7 @@ I work at the intersection of **mathematical finance, inverse problems, numerica
 
 ## Current Research
 
-**Fast Local-Volatility Recalibration for Quote-Driven Option Markets** — Developing an inverse-PDE framework to infer local-volatility surfaces from option quotes and investigating PINNs for rapid recalibration. Benchmarking against finite-difference methods, including Crank–Nicolson schemes.
+**Local Volatility Calibration** — Developing an inverse-PDE framework to infer local-volatility surfaces from option quotes and investigating PINNs for rapid recalibration. Benchmarking against finite-difference methods, including Crank–Nicolson schemes.
 
 Other research includes PINN-based barrier option pricing and Bayesian uncertainty quantification for inverse problems.
 
