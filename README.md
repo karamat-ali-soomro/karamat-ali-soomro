@@ -1,16 +1,14 @@
 # Karamat Ali
 
-**MSc Candidate in Applied Mathematics and Informatics** at Southern Federal University (SFedU), specializing in *Computational Modeling in Technology and Finance.*
+**MSc candidate in Applied Mathematics and Informatics** at Southern Federal University (SFedU), specializing in *Computational Modeling in Technology and Finance.*
 
-My main interest lie in mathematical finance, inverse problems, numerical PDEs, and scientific machine learning. My current research focuses on local-volatility calibration for option markets.
+My main interests lie in mathematical finance, inverse problems, numerical PDEs, and scientific machine learning. My current research focuses on local-volatility calibration for option markets.
 
 [Academic Portfolio](https://karamatalisoomro.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/karamat-ali-soomro-109256218) · [Email](mailto:kaali@sfedu.ru)
 
 ## Research
 
 My thesis explores fast local-volatility recalibration from option quotes, combining inverse PDE methods, Physics-Informed Neural Networks (PINNs), and finite-difference benchmarks such as Crank–Nicolson schemes. I am also interested in PINN-based barrier option pricing and Bayesian uncertainty quantification for inverse problems.
-
-</details>
 
 ## Selected Projects
 
@@ -25,7 +23,7 @@ My thesis explores fast local-volatility recalibration from option quotes, combi
   **specialization** in Computational Modeling in Technology and Finance.
 - **BSc, Mathematics**, Sukkur IBA University — 2021–2025;
   **thesis** on computational uncertainty quantification for inverse problems.
-- Second place, SFedU Science Week Student Scientific Conference (2026), for research on PINN-based barrier option pricing.
+- Second place at the 2026 SFedU Science Week Student Scientific Conference, for research on PINN-based barrier option pricing.
 - Open Doors International Olympiad winner (2025), receiving a fully funded master's scholarship at SFedU.
 - I.I. Vorovich Scholarship, SFedU (2026).
 
@@ -39,4 +37,4 @@ My thesis explores fast local-volatility recalibration from option quotes, combi
 
 ## Experience
 
-**Research analyst and AI trainer** focused on advanced mathematics, mathematical reasoning, and model evaluation; also taught high-school mathematics.
+**Research analyst and AI trainer** focused on advanced mathematics, mathematical reasoning, and model evaluation; also taught high school mathematics.
