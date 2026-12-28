@@ -1,21 +1,14 @@
 # Karamat Ali
 
-**MSc Candidate in Applied Mathematics and Informatics** at Southern Federal University (SFedU), specializing in computational modeling in technology and finance.
+**MSc Candidate in Applied Mathematics and Informatics** at Southern Federal University (SFedU), specializing in *Computational Modeling in Technology and Finance.*
 
-I work across mathematical finance, inverse problems, numerical PDEs, and scientific machine learning. My current research focuses on local-volatility calibration for option markets.
+My main interest lie in mathematical finance, inverse problems, numerical PDEs, and scientific machine learning. My current research focuses on local-volatility calibration for option markets.
 
 [Academic Portfolio](https://karamatalisoomro.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/karamat-ali-soomro-109256218) · [Email](mailto:kaali@sfedu.ru)
 
-[Research](#research) · [Projects](#selected-projects) · [Education](#education--recognition) · [Skills](#toolkit)
-
 ## Research
 
-My thesis explores fast local-volatility recalibration from option quotes, combining inverse PDE methods, Physics-Informed Neural Networks (PINNs), and finite-difference benchmarks such as Crank–Nicolson schemes.
-
-<details>
-<summary>More about my research</summary>
-
-I am also interested in PINN-based barrier option pricing and Bayesian uncertainty quantification for inverse problems.
+My thesis explores fast local-volatility recalibration from option quotes, combining inverse PDE methods, Physics-Informed Neural Networks (PINNs), and finite-difference benchmarks such as Crank–Nicolson schemes. I am also interested in PINN-based barrier option pricing and Bayesian uncertainty quantification for inverse problems.
 
 </details>
 
@@ -28,16 +21,22 @@ I am also interested in PINN-based barrier option pricing and Bayesian uncertain
 
 ## Education & Recognition
 
-- **MSc, Applied Mathematics and Informatics**, Southern Federal University — 2025–present; specialization in Computational Modeling in Technology and Finance.
-- **BSc, Mathematics**, Sukkur IBA University — 2021–2025; thesis on computational uncertainty quantification for inverse problems.
+- **MSc, Applied Mathematics and Informatics**, Southern Federal University — 2025–present;
+  **specialization** in Computational Modeling in Technology and Finance.
+- **BSc, Mathematics**, Sukkur IBA University — 2021–2025;
+  **thesis** on computational uncertainty quantification for inverse problems.
 - Second place, SFedU Science Week Student Scientific Conference (2026), for research on PINN-based barrier option pricing.
 - Open Doors International Olympiad winner (2025), receiving a fully funded master's scholarship at SFedU.
 - I.I. Vorovich Scholarship, SFedU (2026).
 
-## Toolkit
+## Skills & Toolkit
 
-**Programming:** Python, C++, MATLAB  ·  **Scientific computing:** NumPy, SciPy, FEniCS, CUQIpy  ·  **Methods:** numerical PDEs, finite differences, optimization, Bayesian inverse problems, MCMC  ·  **Machine learning:** PINNs, TensorFlow, PyTorch, scikit-learn  ·  **Finance:** Black–Scholes, option pricing, local-volatility models
+- **Programming:** Python, C++, MATLAB  
+- **Scientific computing:** NumPy, SciPy, FEniCS, CUQIpy
+- **Methods:** numerical PDEs, finite differences, optimization, Bayesian inverse problems, MCMC
+- **Machine learning:** PINNs, TensorFlow, PyTorch, scikit-learn
+- **Finance:** Black–Scholes, option pricing, local-volatility models
 
 ## Experience
 
-Research analyst and AI trainer focused on advanced mathematics, mathematical reasoning, and model evaluation; also taught high-school mathematics.
+**Research analyst and AI trainer** focused on advanced mathematics, mathematical reasoning, and model evaluation; also taught high-school mathematics.
